@@ -30,12 +30,9 @@ The dashboard provides insights into Airbnb listings through interactive visuali
 
 ## Power BI Dashboard
 
-[Download the Airbnb Power BI Dashboard (.pbix)](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+[https://drive.google.com/file/d/1rf4ztZKDLsw4DaV3vCn52R03B8fB6JUG/view?usp=sharing]
 
 ## Dashboard Screenshots
 
 Screenshots of the Power BI dashboard will be available in this repository.
 
-## Author
-
-Data Analyst Portfolio Project
